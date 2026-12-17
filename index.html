@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Путешествия — View Transitions API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" id="homeLink"><span class="brand-mark">V</span> wander<span>ly</span></a>
+    <span class="api-status" id="apiStatus">Проверка API…</span>
+  </header>
+
+  <main id="app" class="shell">
+    <section class="intro">
+      <p class="eyebrow">КОЛЛЕКЦИЯ ВПЕЧАТЛЕНИЙ</p>
+      <h1>Мир ближе,<br><em>чем кажется.</em></h1>
+      <p class="lead">Выберите направление — и посмотрите, как View Transitions API связывает два состояния интерфейса.</p>
+    </section>
+
+    <nav class="filters" aria-label="Фильтр направлений">
+      <button class="filter active" data-filter="all">Все места</button>
+      <button class="filter" data-filter="city">Города</button>
+      <button class="filter" data-filter="nature">Природа</button>
+      <button class="filter" data-filter="sea">Море</button>
+    </nav>
+
+    <section id="content" aria-live="polite">
+      <div class="grid" id="grid">
+        <article class="trip-card" data-id="kyoto" data-category="city">
+          <button class="card-button" data-open="kyoto" aria-label="Подробнее: Киото">
+            <div class="photo photo-kyoto" style="view-transition-name: photo-kyoto"><span>01 / ЯПОНИЯ</span></div>
+            <div class="card-copy"><div><h2>Киото</h2><p>Традиции и тишина</p></div><b>↗</b></div>
+          </button>
+        </article>
+        <article class="trip-card" data-id="dolomites" data-category="nature">
+          <button class="card-button" data-open="dolomites" aria-label="Подробнее: Доломиты">
+            <div class="photo photo-dolomites" style="view-transition-name: photo-dolomites"><span>02 / ИТАЛИЯ</span></div>
+            <div class="card-copy"><div><h2>Доломиты</h2><p>Горы и свобода</p></div><b>↗</b></div>
+          </button>
+        </article>
+        <article class="trip-card" data-id="amalfi" data-category="sea">
+          <button class="card-button" data-open="amalfi" aria-label="Подробнее: Амальфи">
+            <div class="photo photo-amalfi" style="view-transition-name: photo-amalfi"><span>03 / ИТАЛИЯ</span></div>
+            <div class="card-copy"><div><h2>Амальфи</h2><p>Побережье и солнце</p></div><b>↗</b></div>
+          </button>
+        </article>
+      </div>
+    </section>
+    <footer>Учебное демо · HTML + CSS + JavaScript · без сторонних библиотек</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
